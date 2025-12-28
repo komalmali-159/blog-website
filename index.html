@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Modern Blog</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+<div class="container">
+<h1 class="logo">My Modern Blog</h1>
+<nav class="nav">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="#categories">Categories</a></li>
+<li><a href="#about">About</a></li>
+</ul>
+</nav>
+<button id="darkToggle" class="dark-btn">🌙</button>
+</div>
+</header>
+
+
+<section class="hero">
+<h2>Welcome to My Professional Blog</h2>
+<p>Fresh ideas • Trends • Inspiration</p>
+</section>
+
+
+<section class="container layout">
+
+
+<aside class="sidebar">
+<div class="widget" id="categories">
+<h3>Categories</h3>
+<button class="cat-btn" data-cat="all">All</button>
+<button class="cat-btn" data-cat="design">Design</button>
+<button class="cat-btn" data-cat="tech">Technology</button>
+<button class="cat-btn" data-cat="health">Health</button>
+</div>
+
+
+<div class="widget">
+<h3>Tags</h3>
+<div class="tags">
+<span>#UI</span><span>#AI</span><span>#Fitness</span>
+</div>
+</div>
+</aside>
+
+
+<main>
+<div id="postContainer" class="posts-grid"></div>
+</main>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
